@@ -1,0 +1,40 @@
+{
+  "pc-mate": [
+    {
+      "url": "https://github.com/danono-studio/PCMate/releases/download/v2.4.2/PCMate_Setup_v2.4.2_x64.exe",
+      "status": "available",
+      "code": 200,
+      "checked": "2026-12-27T14:58:38.616Z"
+    },
+    {
+      "url": "https://github.com/danono-studio/PCMate/releases/download/v2.4.2/PCMate-v2.4.2-win-x64.zip",
+      "status": "available",
+      "code": 200,
+      "checked": "2026-12-27T14:58:38.612Z"
+    }
+  ],
+  "rgb-hub": [
+    {
+      "url": "https://github.com/danono-studio/RGB-LazyHub/releases/download/v2.0.0/RGB_Hub_Setup_2.0.0.exe",
+      "status": "available",
+      "code": 200,
+      "checked": "2026-12-27T14:58:39.022Z"
+    }
+  ],
+  "danono-mic": [
+    {
+      "url": "https://github.com/danono-studio/Danono-Mic/releases/download/v3.4.4/Danono_Mic_Setup_3.4.4.exe",
+      "status": "available",
+      "code": 200,
+      "checked": "2026-12-27T14:58:39.749Z"
+    }
+  ],
+  "danono-remote": [
+    {
+      "url": "https://github.com/danono-studio/Danono-Remote/releases/download/v1.0.0/Danono_Remote_1.0.0.zip",
+      "status": "available",
+      "code": 200,
+      "checked": "2026-12-27T14:58:40.131Z"
+    }
+  ]
+}

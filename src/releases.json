@@ -1,0 +1,59 @@
+{
+  "pc-mate": {
+    "tag": "v2.4.2",
+    "version": "2.4.2",
+    "date": "2026-12-27",
+    "changes": "裂石·鈞分得出純唐和雙切、感謝網友提供建議、立即釋放空間更安全等 7 項更新。",
+    "files": [
+      {
+        "name": "PCMate_Setup_v2.4.2_x64.exe",
+        "size": 57462561,
+        "sha": "64ccdaa8550d9133852e252ddb267b7584539a336256ddfcb68f6b7db8a09c79"
+      },
+      {
+        "name": "PCMate-v2.4.2-win-x64.zip",
+        "size": 57257934,
+        "sha": "a984dba772bc84af6de2b000c47c214bb5b29b4c2899655f5fd72fd056035f5d"
+      }
+    ]
+  },
+  "rgb-hub": {
+    "tag": "v2.0.0",
+    "version": "2.0.0",
+    "date": "2026-12-27",
+    "changes": "自動化、分區、備份等 5 項更新。",
+    "files": [
+      {
+        "name": "RGB_Hub_Setup_2.0.0.exe",
+        "size": 25956689,
+        "sha": "e2d5cd78acb6b469390535d6fbe8eaf5af19e470d24abe2c17190a71b47eff88"
+      }
+    ]
+  },
+  "danono-mic": {
+    "tag": "v3.4.4",
+    "version": "3.4.4",
+    "date": "2026-12-27",
+    "changes": "已通過 42 項模擬檢查。確認視窗未實際操作測試。安裝檔未簽署數位簽章。",
+    "files": [
+      {
+        "name": "Danono_Mic_Setup_3.4.4.exe",
+        "size": 45786499,
+        "sha": "97deeb486471aac8ca4f121d5ddea545ab47e214419843c65041991c431026e9"
+      }
+    ]
+  },
+  "danono-remote": {
+    "tag": "v1.0.0",
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "changes": "Danono Remote 1.0.0，第一個公開版本。",
+    "files": [
+      {
+        "name": "Danono_Remote_1.0.0.zip",
+        "size": 64791,
+        "sha": "fab2c265004df8c115e8b76e332705f07dc18ac9f517e4d120a56d5102da7270"
+      }
+    ]
+  }
+}

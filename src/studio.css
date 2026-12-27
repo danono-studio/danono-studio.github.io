@@ -1,0 +1,116 @@
+/* Shared navigation */
+.languages{display:flex;align-items:center;gap:2px;background:#ffffff04;border:1px solid var(--line);padding:3px;border-radius:10px;font-size:13px}
+.languages a{display:grid;place-items:center;color:#c1bebb;padding:0 9px;height:32px;border-radius:7px}
+.languages a[aria-current]{background:#d9b67522;color:var(--gold2)}
+.languages a:hover{color:white}
+header .wrap{gap:14px}
+nav{gap:clamp(12px,1.6vw,23px);align-items:center}
+nav a{white-space:nowrap}
+.brand{flex-shrink:0}
+html[lang=en] nav{gap:14px;font-size:13px}
+html[lang=en] .home h1{letter-spacing:-.025em}
+html[lang=en] .points b{display:inline-block}
+html[lang=en] .stage .summary{line-height:1.5}
+html[lang=en] .stage .points{font-size:13px}
+html[lang=en] .stage .requirements{font-size:12.5px}
+html[lang=en] .notice{font-size:12px}
+html[lang=en] .tabs label{font-family:system-ui,sans-serif}
+html[lang=en] .tail .log{grid-template-columns:96px 1fr}
+html[lang=en] .tail .log span{grid-column:1/-1}
+html[lang=en] .list li b{display:inline-block}
+html[lang=en] .links{gap:0 12px}
+@media(min-width:861px) and (max-width:1120px){
+  .brand span{display:none}
+  nav,html[lang=en] nav{gap:10px;font-size:12px}
+  .languages a{padding:0 5px}
+  header .wrap{gap:8px;padding:0 12px}
+}
+@media(max-width:860px){
+  header .wrap{gap:4px}
+  .languages{order:1;font-size:12px;padding:1px;gap:0;margin-left:5px}
+  .languages a{padding:0 6px;height:34px}
+  .enhanced .brand span{display:none}
+  .enhanced .menu{order:2;margin:0;width:37px}
+  .enhanced .quick{margin-left:auto;font-size:12px}
+  .enhanced .open nav{max-height:80vh;overflow:auto}
+  header:not(.enhanced) .wrap{height:auto;flex-wrap:wrap;padding:6px 12px}
+  header:not(.enhanced) nav{order:3;justify-content:flex-start}
+  html[lang=en] .home h1{font-size:min(7vw,33px)}
+  html[lang=en] .home{padding-top:18px}
+  html[lang=en] .intro{font-size:13px;line-height:1.4;margin-bottom:10px}
+  html[lang=en] .features button{font-size:12px;padding-inline:4px}
+  html[lang=en] .stage .summary{font-size:13px}
+  html[lang=en] .tail .log{grid-template-columns:1fr}
+  html[lang=en] .mobile{font-size:12px}
+  html[lang=en] .stage .requirements{margin:5px 0 8px}
+}
+@media(min-width:510px) and (max-width:860px){.enhanced .brand span{display:inline}}
+/* Studio */
+.studio,.lessons{max-width:1000px;padding-block:52px 76px}
+.identity{display:flex;align-items:center;gap:44px;padding:10px 12px 35px}
+.identity>img{width:150px;filter:drop-shadow(0 0 32px #d9b67524)}
+.identity h1{margin:0 0 6px;font:700 clamp(32px,5vw,58px)/1.2 system-ui;letter-spacing:-.04em}
+.identity h2,.lesson h3,.lessons article h2{color:var(--gold2)}
+.identity h2{font-size:20px;font-weight:500}
+.identity p,.lessons p,.lesson ol,.fine,.metric time{color:var(--muted)}
+.identity .textlinks{margin-top:12px}
+.numbers,.jump,.portfolio{display:flex;gap:12px}
+.numbers{padding:24px 0;border-block:1px solid #d9b67542;background:linear-gradient(90deg,transparent,#d9b6750b,transparent);margin:0 0 38px;gap:0}
+.numbers div{flex:1;text-align:center;color:#cccbd0;font-size:15px}
+.numbers div+div{border-left:1px solid var(--line)}
+.numbers b{display:block;color:var(--gold2);font:600 40px/1.3 system-ui;font-variant-numeric:tabular-nums}
+.studio>h2{font-size:22px}
+.metric{display:grid;grid-template-columns:34px 155px 1fr 64px 150px;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.metric b,.metric time{text-align:right}
+.metric img,.jump img{width:32px;height:32px;object-fit:contain;border-radius:7px}
+.metric i,.metric i span{display:block;height:6px;background:#ffffff10;border-radius:6px}
+.metric i span{background:var(--metal)}
+.metric a:hover,.portfolio a:hover,.jump a:hover{color:var(--gold2);text-decoration:underline}
+.fine,.metric time{font-size:13px}
+.metric+.fine{margin-top:16px}
+.works{margin-top:40px}
+.portfolio{margin-top:18px;flex-wrap:wrap}
+.portfolio a{display:grid;gap:7px;padding:20px;flex:1;min-width:150px;background:#17181b;border:1px solid var(--line);border-radius:14px}
+.portfolio img{width:45px;border-radius:10px}
+.portfolio small{color:var(--gold2)}
+.lessons h1{margin-top:0;margin-bottom:6px}
+.jump{margin:24px 0 10px;flex-wrap:wrap}
+.jump a{display:flex;gap:10px;align-items:center;padding:10px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.lessons article{border-top:1px solid #d9b67540;padding-top:24px;scroll-margin-top:70px;margin-bottom:54px}
+.lesson{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:26px}
+.lesson ol{padding-left:22px}
+.lesson li,.lesson p{margin-bottom:10px}
+.lesson h3{margin-bottom:10px}
+.lesson ol+h3{margin-top:24px}
+.lesson .shot{display:block;margin-bottom:16px}
+@media(max-width:700px){
+  .studio,.lessons{padding:26px 17px 48px}
+  .identity{display:block;text-align:center;padding:0 0 22px}
+  .identity>img{width:74px}
+  .identity h2{font-size:16px}
+  .identity p,.lessons p,.lesson ol{font-size:14px}
+  .identity .textlinks{justify-content:center;gap:6px 14px;font-size:13px}
+  .numbers{padding-block:16px;margin-bottom:24px}
+  .numbers b{font-size:27px}
+  .numbers div,.metric time,.fine{font-size:12px}
+  .metric{grid-template-columns:28px 1fr auto;gap:3px 10px;font-size:14px;padding-block:10px}
+  .metric time{grid-column:2/4;text-align:left}
+  .metric i{display:none}
+  .metric img{width:26px;height:26px;grid-row:1/3}
+  .jump{gap:6px}
+  .jump a{flex:1;flex-direction:column;gap:5px;font-size:12px;white-space:nowrap;padding:10px 4px}
+  .lesson{grid-template-columns:1fr;gap:18px}
+  .portfolio a{min-width:130px;font-size:14px;padding:12px}
+}
+@media(min-width:374px) and (max-width:509px){
+  .enhanced .brand{gap:6px}
+  .enhanced .brand span{display:block;max-width:70px;font-size:11px;line-height:1.23;letter-spacing:.1em}
+}
+@media(max-width:373px){
+  html[lang=en] .enhanced .quick{max-width:62px;line-height:1.25}
+}
+.lessons article:first-of-type ol{list-style:disc}
+
+
+header .quick,.languages a{white-space:nowrap}
+@media(min-width:374px) and (max-width:399px){.enhanced .brand span{display:none}}
