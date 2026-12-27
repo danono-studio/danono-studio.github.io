@@ -204,7 +204,6 @@ footer a{display:inline-block;margin-inline:6px}
   .home h1{font-size:min(32px,7.6vw)}
   .tabs{grid-template-columns:repeat(6,minmax(0,1fr));border-radius:16px}
   .tabs label{grid-column:span 2;font-size:13px;border-radius:10px}
-  .tabs label:nth-of-type(n+4){grid-column:span 3;flex-direction:row;gap:7px;padding:10px 0}
   .stage h2{font-size:27px}
   .stage .meta{margin:4px 0 6px}
   .stage .requirements{border:none;padding:0;margin:8px 0 12px}
@@ -213,7 +212,7 @@ footer a{display:inline-block;margin-inline:6px}
   .points{border-top:1px solid var(--line)}
 }
 @media(max-width:359px){
-  .tabs label:nth-of-type(n+4){font-size:12px;gap:3px}
+  .tabs label{font-size:12px}
 }
 /* 導覽與分頁 */
 header.scrolled{background:#090a0cf5}

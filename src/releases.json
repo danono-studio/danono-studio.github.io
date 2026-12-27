@@ -55,5 +55,18 @@
         "sha": "fab2c265004df8c115e8b76e332705f07dc18ac9f517e4d120a56d5102da7270"
       }
     ]
+  },
+  "danono-gear": {
+    "tag": "v1.9.0",
+    "version": "1.9.0",
+    "date": "2026-12-27",
+    "changes": "滑鼠、12 種動態燈效、麥克風與輸出等 5 項更新。",
+    "files": [
+      {
+        "name": "Danono_Gear_Setup_1.9.0.exe",
+        "size": 53581145,
+        "sha": "ff06af204a4c308de75fe6df5fb4e3ee2ceadc1ec8cd4dee8022dbd492828000"
+      }
+    ]
   }
 }

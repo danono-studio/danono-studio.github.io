@@ -283,6 +283,7 @@ page('faq/index.html', {
   <ul class="list">
     <li><b>本站</b>本站會在瀏覽器記住你選擇的語言。沒有加入訪客追蹤。下載檔案和回報問題時會連到 GitHub。</li>
     <li><b>PC Mate</b>會連網檢查更新、讀取 Steam 遊戲頁面、查價或測速。沒有遙測，截圖和報告保存在你的電腦。</li>
+    <li><b>Danono Gear</b>會連到 GitHub 查詢最新版本，並從網路抓取裝置照片。照片可以關掉，設定保存在你的電腦。</li>
     <li><b>RGB Hub、Danono Mic</b>檢查更新時會連到 GitHub 查詢最新版本。</li>
     <li><b>Danono Remote</b>工具本身不連網，也不存取密碼或金鑰。</li>
   </ul>

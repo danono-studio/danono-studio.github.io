@@ -2,11 +2,11 @@
   "pc-mate": [
     {
       "tag": "v2.4.2",
-      "downloads": 50,
+      "downloads": 56,
       "published": "2026-12-26T16:22:18Z",
       "preview": false,
       "body": "### 繁體中文\n- **裂石·鈞分得出純唐和雙切**：以前一律當成雙切。現在會看武器增傷和防具定音來判斷，也可以自己選，更換建議跟著變。找不到公開的純唐完整配置，所以條數是推算的，頁面上有說明。\n- **感謝網友提供建議**：純唐和雙切要分開，是玩家告訴我們的。看到不對的地方，請按「數字不對？」回報。\n- **立即釋放空間更安全**：只會清掉這次清理的檔案。之後你自己刪掉的同名檔案，會留在資源回收筒；顯示的大小也更準。\n- **匯入備份更安全**：中途關閉或存檔失敗，備用裝備都不會被蓋掉；沒有存成功會直接告訴你。\n- **手機版資料更安全**：收下別人的裝備前，會先問要不要換掉自己的弓和射玦。手機存不進去時會一直提醒；裝備沒填完時，連結不會顯示畢業率。\n- **看硬碟空間更穩定**：掃描時拔掉外接硬碟，程式不會再關掉；看完每週報告再回來，資料夾也能正常打開。\n- **小修正**：備份遊戲存檔時不能同時解除安裝；不能備份時會說明原因；測速的說明更清楚；用管理員模式時，網頁會用一般權限打開。\n\n### 简体中文\n- **裂石·钧分得出纯唐和双切**：以前一律当成双切。现在会看武器增伤和防具定音来判断，也可以自己选，更换建议跟着变。找不到公开的纯唐完整配置，所以条数是推算的，页面上有说明。\n- **感谢网友提供建议**：纯唐和双切要分开，是玩家告诉我们的。看到不对的地方，请按「数字不对？」报告。\n- **立即释放空间更安全**：只会清掉这次清理的文件。之后你自己删掉的同名文件，会留在回收站；显示的大小也更准。\n- **导入备份更安全**：中途关闭或存档失败，备用装备都不会被盖掉；没有存成功会直接告诉你。\n- **手机版数据更安全**：收下别人的装备前，会先问要不要换掉自己的弓和射玦。手机存不进去时会一直提醒；装备没填完时，链接不会显示毕业率。\n- **看硬盘空间更稳定**：扫描时拔掉外置硬盘，程序不会再关掉；看完每周报告再回来，文件夹也能正常打开。\n- **小修正**：备份游戏存档时不能同时卸载；不能备份时会说明原因；测速的说明更清楚；用管理员模式时，网页会用普通权限打开。\n\n### English\n- **Heng Blade only and Dual-switch are told apart**: every Stonesplit - Strength set used to be called Dual-switch. PC Mate now looks at the weapon boost and the armor attunements, you can also choose yourself, and the swap advice follows. No complete published set for Heng Blade only was found, so its counts are derived, and the page says so.\n- **Thanks to a player for the suggestion**: a player told us that these two need to be separate. If something looks wrong to you, use the “Wrong number?” button.\n- **Free up space now is safer**: it removes only the files from that cleanup. A file with the same name that you delete later stays in the Recycle Bin. The size shown is more accurate too.\n- **Importing a backup is safer**: your spare gear is no longer overwritten when the import is cut short or cannot be saved, and PC Mate tells you when saving fails.\n- **Your data on the phone page is safer**: it asks before a shared set replaces your bow and ring, keeps a warning on screen while your phone cannot save, and links to unfinished sets no longer show a rating.\n- **What fills my drive is more stable**: unplugging an external drive during a scan no longer closes PC Mate, and folders open normally after you view the weekly report.\n- **Small fixes**: a game cannot be uninstalled while its saves are being backed up, the reason is shown when a backup is not possible, the speed test explains its result better, and web pages open with normal rights when PC Mate runs as administrator.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v2.4.1",
@@ -14,7 +14,7 @@
       "published": "2026-12-26T07:57:01Z",
       "preview": false,
       "body": "### 繁體中文\n- **備用裝備不會再不見**：電腦版換上備用裝備後，如果沒儲存就離開，那件裝備會消失。現在按儲存才會真的交換。\n- **手機備份包含弓和射玦**：只存了弓或射玦時，備份檔以前不會包含它們。\n- **造船計算不會再卡住**：機率填得很低，或讀進數字異常的備份時，頁面會照常顯示結果。\n- **屬性頁更準**：清掉的數字不會再留在比較裡，壞掉的數字不會讓頁面打不開。手機版換裝後會提醒你重拍屬性頁，不用舊數字估算傷害。\n- **小修正**：每週報告不會把變小的資料夾說成不見了；外接硬碟沒接上時，舊的隔離檔案會留在清單裡。\n\n### 简体中文\n- **备用装备不会再不见**：电脑版换上备用装备后，如果没保存就离开，那件装备会消失。现在按保存才会真的交换。\n- **手机备份包含弓和射玦**：只存了弓或射玦时，备份文件以前不会包含它们。\n- **造船计算不会再卡住**：几率填得很低，或读进数字异常的备份时，页面会照常显示结果。\n- **属性页更准**：清掉的数字不会再留在比较里，坏掉的数字不会让页面打不开。手机版换装后会提醒你重拍属性页，不用旧数字估算伤害。\n- **小修正**：每周报告不会把变小的文件夹说成不见了；外置硬盘没接上时，旧的隔离文件会留在清单里。\n\n### English\n- **Spare gear no longer disappears**: in the desktop app, an item from the spare gear box was lost if you equipped it and left without saving. Swaps now count only when you save.\n- **Phone backups include bows and archer's rings**: a backup used to leave them out when nothing else was saved.\n- **The boat calculator no longer freezes**: it answers at once, even with a very low rate or unusual numbers from a backup.\n- **More reliable attribute numbers**: cleared numbers no longer stay in comparisons, and damaged ones no longer stop the page. After a gear swap, the phone page asks for a new photo instead of estimating damage from old numbers.\n- **Small fixes**: the weekly report no longer calls a smaller folder gone, and old quarantined files stay in the list while their drive is not connected.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v2.4",
@@ -22,7 +22,7 @@
       "published": "2026-12-25T14:46:24Z",
       "preview": false,
       "body": "### 繁體中文\n- **三種新外觀和新圖標**：電影場景（預設）、透明玻璃、精品攝影，都有淺色和深色，每個區塊有自己的背景。在「設定」的「主題」裡換。背景圖和圖標是用 AI 製作的。\n- **江南版 2.5.2**：看過官方公告，沒有提到等級上限和裝備詞條變動，所以分數標準不變。造船頁加上會送八音竅的新玩法「探寶盆」。\n- **轉律建議**：告訴你哪件裝備該轉哪一條，還有轉一次就變好的機率。\n- **半成品值不值得調**：詞條還沒滿 5 條的裝備，幫你估算繼續調律的機率。官方沒公布調律機率，所以當成每種詞條一樣。\n- **備用裝備箱**：最多放 30 件備用裝備，一鍵找出最佳組合。沒有算套裝效果。\n- **鳴金改成只看會意**：會心和精準詞條不再算分，也不再叫你補，弓箭推薦追影。\n- **讀截圖更準**：會心率不會再漏掉，縮小過的截圖也讀得更完整。感謝玩家回報。\n- **弓箭和射玦**：截圖也會讀，分開評分，還會比較三種弓箭套裝。\n- **論劍裝**：打玩家的詞條算分，打首領的不算。\n- **英文版遊戲截圖**：英文版的裝備圖也能讀。這是新功能，請核對數字。Windows 要先裝英文。\n- **定音**：截圖會讀定音和止戈定音，也能自己選。只顯示，不算進畢業率。\n- **修正**：檢查更新失敗時會說明，不再顯示全部最新；會列出 Microsoft Store 軟體；設定檔被其他程式占用時不會被清空；畫面當掉會自動恢復。\n- **安裝和解除安裝**：安裝檔會找到電腦裡原本的 PC Mate（包括免安裝版），直接在原資料夾更新。解除安裝可以勾選要不要保留設定和紀錄，其他的都會移除。更新後，工作列、開始功能表和桌面的捷徑會換成新圖示。\n\n### 简体中文\n- **三种新外观和新图标**：电影场景（默认）、透明玻璃、精品摄影，都有浅色和深色，每个区块有自己的背景。在「设置」的「主题」里换。背景图和图标是用 AI 制作的。\n- **江南版 2.5.2**：看过官方公告，没有提到等级上限和装备词条变动，所以分数标准不变。造船页加上会送八音窍的新玩法「探宝盆」。\n- **转律建议**：告诉你哪件装备该转哪一条，还有转一次就变好的几率。\n- **半成品值不值得调**：词条还没满 5 条的装备，帮你估算继续调律的几率。官方没公布调律几率，所以当成每种词条一样。\n- **备用装备箱**：最多放 30 件备用装备，一键找出最佳组合。没有算套装效果。\n- **鸣金改成只看会意**：会心和精准词条不再算分，也不再叫你补，弓箭推荐追影。\n- **读截图更准**：会心率不会再漏掉，缩小过的截图也读得更完整。感谢玩家报告。\n- **弓箭和射玦**：截图也会读，分开评分，还会比较三种弓箭套装。\n- **论剑装**：打玩家的词条算分，打首领的不算。\n- **英文版游戏截图**：英文版的装备图也能读。这是新功能，请核对数字。Windows 要先装英文。\n- **定音**：截图会读定音和止戈定音，也能自己选。只显示，不算进毕业率。\n- **修正**：检查更新失败时会说明，不再显示全部最新；会列出 Microsoft Store 软件；设置档被其他程序占用时不会被清空；画面崩溃会自动恢复。\n- **安装和卸载**：安装包会找到电脑里原本的 PC Mate（包括免安装版），直接在原文件夹更新。卸载可以勾选要不要保留设置和记录，其他的都会移除。更新后，任务栏、开始功能表和桌面的捷径会换成新图标。\n\n### English\n- **Three new looks and a new icon**: Film scene (the default), Clear glass and Studio photo, each in light and dark, with a background for every section. Change it in Settings under Theme. The background pictures and the icon were made with AI.\n- **Jiangnan, version 2.5.2**: the official notices name no change to the level cap or gear affixes, so ratings use the same numbers. The boat page mentions the new treasure basin (探寶盆) that gives Harmonic Cores.\n- **Retuning advice**: shows which affix to retune on each item and the chance that one retune improves it.\n- **Odds for unfinished items**: for an item with fewer than 5 affixes, estimates whether it is worth tuning further. Tuning odds are not published, so every affix counts as equally likely.\n- **Spare gear box**: keep up to 30 spare items and find the best set with one click. Set bonuses are not included.\n- **Bellstrike looks at Affinity only**: critical and precision affixes no longer count or get recommended, and the suggested bow set is Affinity.\n- **Better screenshot reading**: Critical Rate is no longer skipped, and smaller screenshots are read more completely. Thanks to the player who reported it.\n- **Bow and archer's ring**: read from screenshots and rated separately, with a comparison of the three bow sets.\n- **Duel build**: affixes that work against players count, the ones against bosses do not.\n- **English game screenshots**: gear pictures from the English game can be read too. This is new, so please check the numbers. Windows needs English installed.\n- **Attunement**: read from screenshots, Arena attunement included, or set by hand. It is shown only and not part of the rating.\n- **Fixes**: a failed update check says so instead of showing everything as up to date, Microsoft Store apps are listed, a settings file locked by another program is no longer overwritten, and the window recovers when its display crashes.\n- **Install and uninstall**: the installer finds the copy already on your PC, portable ones included, and updates it in place. When uninstalling, a check box lets you keep your settings and history. Everything else is removed. After an update, your shortcuts show the new icon.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v2.3.2",
@@ -30,7 +30,7 @@
       "published": "2026-12-24T04:28:32Z",
       "preview": false,
       "body": "### 繁體中文\n**🔧 修正版**\n- **讀得到遊戲的全螢幕裝備畫面**：有「造詣」大數字的那種畫面，手機網頁版以前讀不到，現在武器可以讀了。電腦版還讀不準，會請你改用手機版，不再填錯數字。\n- **感謝 Threads 網友回報**：這個問題是網友在 Threads 傳錄影和截圖告訴我們的，謝謝你。\n- **明天（12/25）更新 v2.4**：這版只有修正，新功能會在 v2.4 推出。\n\n### 简体中文\n**🔧 修正版**\n- **读得到游戏的全屏装备画面**：有「造诣」大数字的那种画面，手机网页版以前读不到，现在武器可以读了。电脑版还读不准，会请你改用手机版，不再填错数字。\n- **感谢 Threads 网友反馈**：这个问题是网友在 Threads 传录像和截图告诉我们的，谢谢你。\n- **明天（12/25）更新 v2.4**：这版只有修正，新功能会在 v2.4 推出。\n\n### English\n**🔧 Fix release**\n- **The full-screen item page can be read**: the phone page could not read the page with the big mastery number. It now reads weapons from it. The desktop app cannot read it reliably yet, so it points you to the phone page instead of filling in wrong numbers.\n- **Thanks to a player on Threads**: this bug was found thanks to a screen recording and a screenshot a player sent us on Threads.\n- **v2.4 arrives tomorrow (December 25)**: this version only contains fixes. The new features come with v2.4.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v2.3.1",
@@ -38,7 +38,7 @@
       "published": "2026-12-23T11:37:53Z",
       "preview": false,
       "body": "### 繁體中文\n**🔧 修正版**\n- **讀裝備截圖更準**：修正「敏」讀成別的詞條、1 看成 7 和漏讀的問題。之前讀進去的裝備，建議重新截圖讀一次。\n- **壞掉的紀錄不會再卡住頁面**：讀不出來的那筆會略過並告訴你，其他紀錄照常打開。\n- **存檔更安全**：檔案如果損壞，會說明發生什麼事，並把壞掉的檔案留一份。\n- **小修正**：造船頁、匯出 CSV、長視窗的位置，以及安裝檔的檢查。\n\n### 简体中文\n**🔧 修正版**\n- **读装备截图更准**：修正「敏」读成别的词条、1 看成 7 和漏读的问题。之前读进去的装备，建议重新截图读一次。\n- **坏掉的记录不会再卡住页面**：读不出来的那笔会略过并告诉你，其他记录照常打开。\n- **存档更安全**：文件如果损坏，会说明发生什么事，并把坏掉的文件留一份。\n- **小修正**：造船页、导出 CSV、长窗口的位置，以及安装包的检查。\n\n### English\n**🔧 Fix release**\n- **More accurate screenshot reading**: fixed Agility read as another affix, a 1 taken for a 7, and missed affixes. Please read your saved gear from screenshots once more.\n- **A damaged record no longer blocks the page**: it is skipped with a message, and all other records open as usual.\n- **Safer saving**: if a file gets damaged, PC Mate says so and keeps a copy of it.\n- **Small fixes**: the boat page, CSV export, where long windows open, and the installer check.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v2.3",
@@ -46,7 +46,7 @@
       "published": "2026-12-22T16:07:35Z",
       "preview": false,
       "body": "**PC Mate v2.3 is here! 🎉**\n\nPlaying Where Winds Meet? The gear page now tells you which game version its data covers, and it no longer guesses a rating for items above level 100. You can also move your gear between your PC and the phone page at [pcmate.pages.dev/wwm](https://pcmate.pages.dev/wwm) with a backup file. Spotted a number that looks off? Hit the new \"Wrong number?\" button and send a report, ideally with a screenshot. Your reports help make PC Mate more accurate. Free to download, with no account needed.\n\n### 繁體中文\n- **看得到資料版本**：燕雲裝備頁會標出資料適用哪一版，大改版後會提醒你數據還在核對。\n- **不會亂算新等級**：超過 100 級的裝備會直接告訴你還不支援，不再用舊上限打分數。\n- **跟手機版互通**：手機網頁版（pcmate.pages.dev/wwm）的備份檔可以在設定裡匯入，電腦版的備份也能在手機讀。\n- **隱私說明**：設定裡可以打開，寫清楚存了什麼、會連到哪些網站。\n- **數字不對？**：畢業率和造船下面多一個按鈕，按一下就能回報。裝備頁也會列出正在徵求的資料。\n\n### 简体中文\n- **看得到数据版本**：燕云装备页会标出数据适用哪一版，大改版后会提醒你数据还在核对。\n- **不会乱算新等级**：超过 100 级的装备会直接告诉你还不支持，不再用旧上限打分数。\n- **跟手机版互通**：手机网页版（pcmate.pages.dev/wwm）的备份文件可以在设置里导入，电脑版的备份也能在手机读。\n- **隐私说明**：设置里可以打开，写清楚存了什么、会连到哪些网站。\n- **数字不对？**：毕业率和造船下面多一个按钮，按一下就能报告。装备页也会列出正在征求的数据。\n\n### English\n- **Data version shown**: the Where Winds Meet gear page says which game version it covers, and warns you while new data is being checked.\n- **No wrong ratings for newer gear**: items above level 100 are reported as not supported yet instead of being rated against old maximums.\n- **Works with the phone page**: import its backup file in Settings, or open a PC backup on your phone at pcmate.pages.dev/wwm.\n- **Privacy page**: open it from Settings to see what is stored and which sites are contacted.\n- **Wrong number?**: a button below the gear rating and the boat cost opens a short report form. The gear page also lists the data that is still wanted.\n\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v2.2",
@@ -54,7 +54,7 @@
       "published": "2026-12-21T02:27:16Z",
       "preview": false,
       "body": "### 繁體中文\n- **造船計算器**：算出浮景舫和銜光舫還缺多少材料、大約要花多少錢，7 種貨幣可以切換。資料來自玩家網站，可以自己改。\n- **配裝方向更多**：每個流派都能選大外、小外、肉盾或自訂；沒有公開畢業配置的只看詞條數值。\n- **畢業率更準**：漏讀的詞條會提醒你補上，補齊才算畢業率；牽絲·玉和破竹·風的屬性攻擊也修正了。\n- **截圖選得到了**：選圖片改用 Windows 自己的視窗。\n- **資源回收筒更清楚**：會顯示進度，一次只有一個紅色按鈕，不會再搞混清空和刪除。\n- **紀錄不怕不見**：備份會包含裝備和打法紀錄；有沒儲存的內容時，關閉前會先問你。\n- **修正多個小問題**：健康檢查會跟著清理結果更新、自己加的資料夾可以移除、英文版會打開英文官網。\n\n### 简体中文\n- **造船计算器**：算出浮景舫和衔光舫还缺多少材料、大约要花多少钱，7 种货币可以切换。数据来自玩家网站，可以自己改。\n- **配装方向更多**：每个流派都能选大外、小外、肉盾或自定义；没有公开毕业配置的只看词条数值。\n- **毕业率更准**：漏读的词条会提醒你补上，补齐才算毕业率；牵丝·玉和破竹·风的属性攻击也修正了。\n- **截图选得到了**：选图片改用 Windows 自己的窗口。\n- **回收站更清楚**：会显示进度，一次只有一个红色按钮，不会再搞混清空和删除。\n- **记录不怕不见**：备份会包含装备和打法记录；有没保存的内容时，关闭前会先问你。\n- **修正多个小问题**：健康检查会跟着清理结果更新、自己加的文件夹可以移除、英文版会打开英文官网。\n\n### English\n- **Boat cost calculator**: what the Mirage and Radiance Boats still need and roughly what that costs, in seven currencies. Figures come from player sites and can be edited.\n- **More build types**: every Path offers Max Attack, Min Attack, Tank and Custom; types without a published target rate roll quality only.\n- **More accurate gear rating**: missing affixes are pointed out and must be added before a set is rated; elemental attack is corrected for Silkbind - Jade and Bamboocut - Wind.\n- **Choosing screenshots works again**: pictures are now picked in Windows’ own window.\n- **Clearer Recycle Bin**: progress is shown, and one red button at a time means no mix-up between emptying and deleting.\n- **Your records are safer**: backups include gear sets and analyses, and closing with unsaved work asks first.\n- **Many small fixes**: the health check follows your cleanups, folders you added can be removed, and official links open in your language.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v2.1",
@@ -62,7 +62,7 @@
       "published": "2026-12-16T12:26:26Z",
       "preview": false,
       "body": "### 繁體中文\n- **鳴金·霆兩把槍不再互相蓋掉**：主武器和副武器改用名稱和詞條分辨，一次傳兩把槍會各放一格；分不出是哪一把時會直接問你。12 個流派的武器搭配都重新測過。\n- **流派和大外／小外一眼看清楚**：流派改成大按鈕，每個都寫出兩把武器；配裝方向用兩張大卡片選大外流或小外流，自動判斷的結果會直接寫出來。\n- **武器格子標出武器種類**：主武器、副武器會顯示你戴的武器，還沒加的會寫出該放哪一種。\n\n### 简体中文\n- **鸣金·霆两把枪不再互相盖掉**：主武器和副武器改用名称和词条分辨，一次传两把枪会各放一帧；分不出是哪一把时会直接问你。12 个流派的武器搭配都重新测过。\n- **流派和大外／小外一眼看清楚**：流派改成大按钮，每个都写出两把武器；配装方向用两张大卡片选大外流或小外流，自动判断的结果会直接写出来。\n- **武器格子标出武器种类**：主武器、副武器会显示你戴的武器，还没加的会写出该放哪一种。\n\n### English\n- **Bellstrike - Bolt's two spears no longer replace each other**: main and second weapon are now told apart by name and affixes, so two spears sent together each get their own slot; when PC Mate cannot tell which one it is, it asks. Weapon pairs of all 12 Paths were tested again.\n- **Path and build type at a glance**: every Path is a button that names its two weapons, and Max or Min Attack build is a choice between two big cards; the automatic guess is written out.\n- **Weapon slots show the weapon type**: the main and second weapon slots show what you wear, or which weapon still goes there. Weapon names now show in English too.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v2.0",
@@ -70,7 +70,7 @@
       "published": "2026-12-15T12:55:50Z",
       "preview": false,
       "body": "### 繁體中文\n- **安裝版**：PC Mate 有安裝程式了，有開始功能表捷徑、固定的安裝位置，也能從 Windows 設定解除安裝。一樣會自動更新，免安裝的 zip 也繼續提供。免安裝版會問你一次要不要改用安裝版，設定都會保留。\n- **分享卡**：一鍵把燕雲裝備做成水墨風的角色面板。12 個流派各有自己的背景畫，卡上有畢業率、五維、三率和畢業標準、增傷效果。可以直接複製貼到 FB、Discord，或存成 PNG、JPG。卡片下方有 QR Code，掃了就能下載 PC Mate。\n- **AI 生圖提示詞**：把你的數值複製成提示詞，貼到 ChatGPT 或 Gemini，就能請 AI 畫一張你專屬的面板。\n- **小外流畢業率**：大外、小外和雙切都能算，會自動判斷你走哪一種，給對應的換詞條建議。小外的畢業配置參考公開的玩家計算器（陸服）。\n- **這件要不要換？**：丟一張新裝備截圖，直接和身上那件比，告訴你換了畢業率會升還是降。\n- **AI 讀外語截圖**：用 AI 匯入裝備時，英文或越南文的詞條名稱會自動換成 PC Mate 的名稱。\n- **更多流派有建議**：鳴金·霆、牽絲·翊、破竹·樽也有換詞條建議了。\n\n### 简体中文\n- **安装版**：PC Mate 有安装程序了，有开始功能表捷径、固定的安装位置，也能从 Windows 设置卸载。一样会自动更新，免安装的 zip 也继续提供。免安装版会问你一次要不要改用安装版，设置都会保留。\n- **分享卡**：一键把燕云装备做成水墨风的角色面板。12 个流派各有自己的背景画，卡上有毕业率、五维、三率和毕业标准、增伤效果。可以直接复制贴到 FB、Discord，或存成 PNG、JPG。卡片下方有 QR Code，扫了就能下载 PC Mate。\n- **AI 生图提示词**：把你的数值复制成提示词，贴到 ChatGPT 或 Gemini，就能请 AI 画一张你专属的面板。\n- **小外流毕业率**：大外、小外和双切都能算，会自动判断你走哪一种，给对应的换词条建议。小外的毕业配置参考公开的玩家计算器（陆服）。\n- **这件要不要换？**：丢一张新装备截图，直接和身上那件比，告诉你换了毕业率会升还是降。\n- **AI 读外语截图**：用 AI 导入装备时，英文或越南文的词条名称会自动换成 PC Mate 的名称。\n- **更多流派有建议**：鸣金·霆、牵丝·翊、破竹·樽也有换词条建议了。\n\n### English\n- **Installer**: PC Mate now comes with a setup program too: Start menu shortcut, a fixed folder and an uninstaller in Windows settings. It still updates itself, and the portable zip stays available. A portable copy offers to switch once; your settings are kept.\n- **Share card**: turn your Where Winds Meet gear into an ink-wash character sheet in one click. Each of the 12 Paths has its own painting; the card shows your rating, attributes, the three rates against their targets and your damage boosts. Copy it into Facebook or Discord, or save it as PNG or JPG. A QR code on the card leads to the PC Mate download.\n- **AI image prompt**: copy your numbers as a prompt for ChatGPT or Gemini and get your own version drawn.\n- **Min-attack builds**: gear rating now knows max-attack, min-attack and dual-switch sets, works out which one you are building and gives matching swap advice. Targets for min-attack come from a public player calculator (mainland server).\n- **Should I wear it?**: drop in a screenshot of a new item to compare it with the one you wear and see whether your rating goes up or down.\n- **AI reads other languages**: when importing gear with AI, English or Vietnamese affix names are turned into PC Mate names.\n- **More Paths covered**: Bellstrike - Bolt, Silkbind - Wings and Bamboocut - Draught now get swap advice too.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v1.9.9",
@@ -78,7 +78,7 @@
       "published": "2026-12-14T11:46:30Z",
       "preview": false,
       "body": "### 繁體中文\n- **保持最新版**：打開時有新版會先更新；沒網路照常能用。\n- **裝備畢業率**（燕雲十六聲）：標出詞條適合打 BOSS 還是論劍，換詞條會估算傷害差多少。估算來自玩家實測，不是官方數據。\n- **招式名稱**核對到國際服 2.5 版，多了 14 個奇術和變招。\n- **價格走勢**：處理器、顯示卡、記憶體和 SSD，看台灣價格這一年漲跌多少。\n- **每週報告**：看 C 槽多了什麼、裝備進步多少，只存在你的電腦。\n- **C 槽被誰吃掉**：常見資料夾是什麼、能不能刪，都用白話說明。\n- **每頁都有說明**：怎麼用、會不會動到檔案、資料從哪來。\n- **開機時啟動**：預設關閉，也能縮到右下角。\n- **贊助**可以刷信用卡，也支援 Apple Pay、Google Pay 和 PayPal。所有功能一樣免費。\n- **遊戲錄影**改名**影片整理**，因為也會找到其他影片。\n- **更可靠**：存檔備份漏掉檔案時會告訴你，回收筒全選只選看得到的，出錯時說清楚原因。\n\n### 简体中文\n- **保持最新版**：打开时有新版会先更新；没网络照常能用。\n- **装备毕业率**（燕云十六声）：标出词条适合打 Boss 还是论剑，换词条会估算伤害差多少。估算来自玩家实测，不是官方数据。\n- **招式名称**核对到国际服 2.5 版，多了 14 个奇术和变招。\n- **价格走势**：处理器、显卡、内存和 SSD，看台湾价格这一年涨跌多少。\n- **每周报告**：看 C 盘多了什么、装备进步多少，只存在你的电脑。\n- **C 盘被谁吃掉**：常见文件夹是什么、能不能删，都用白话说明。\n- **每页都有说明**：怎么用、会不会动到文件、数据从哪来。\n- **开机时启动**：默认关闭，也能缩到右下角。\n- **赞助**可以刷信用卡，也支持 Apple Pay、Google Pay 和 PayPal。所有功能一样免费。\n- **游戏录像**改名**视频整理**，因为也会找到其他视频。\n- **更可靠**：存档备份漏掉文件时会告诉你，回收站全选只选看得到的，出错时说清楚原因。\n\n### English\n- **Always up to date**: when a new version is out, PC Mate installs it at startup. It still works offline.\n- **Gear rating** (Where Winds Meet): marks which affixes suit bosses or duels, and estimates the damage gain of a swap. The estimate comes from player tests, not official data.\n- **Move names** checked up to global version 2.5, with 14 more mystic skills and variants.\n- **Price history**: how processor, graphics card, memory and SSD prices moved in Taiwan over the past year.\n- **Weekly report**: what grew on drive C and how your gear improved. Kept on your PC only.\n- **What fills my drive** now says what each common folder is and whether it can be deleted.\n- **About each page**: how to use it, whether it touches files, and where the data comes from.\n- **Start with Windows**, off by default, minimized if you like.\n- **Donate** by credit card, Apple Pay, Google Pay or PayPal. Every feature stays free.\n- **Game recordings** is now **Video cleanup**, because it also finds other videos.\n- **More reliable**: save backups tell you when a file is missing, \"Select all\" in the Recycle Bin only ticks what you see, and errors say what went wrong.\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     },
     {
       "tag": "v1.9.8",
@@ -86,17 +86,17 @@
       "published": "2026-12-12T04:24:28Z",
       "preview": false,
       "body": "### 繁體中文\r\n- **贊助**：覺得好用，可以用 PayPal 請作者喝杯咖啡，功能一樣全部免費\r\n- **GitHub 搬家**：PC Mate 搬到 danono-studio/PCMate。如果 1.9.7 或更舊的版本顯示「沒有更新成功」，請手動下載這一版一次，之後就能正常自動更新\r\n\r\n### 简体中文\r\n- **赞助**：觉得好用，可以用 PayPal 请作者喝杯咖啡，功能一样全部免费\r\n- **GitHub 搬家**：PC Mate 搬到 danono-studio/PCMate。如果 1.9.7 或更旧的版本显示“没有更新成功”，请手动下载这一版一次，之后就能正常自动更新\r\n\r\n### English\r\n- **Donate**: buy the author a coffee on PayPal if you like PC Mate. Every feature stays free\r\n- **New home**: PC Mate moved to danono-studio/PCMate. If v1.9.7 or older says the update failed, download this version by hand once; updates work normally after that\r\n",
-      "checked": "2026-12-27T14:58:38.616Z"
+      "checked": "2026-12-27T15:21:32.513Z"
     }
   ],
   "rgb-hub": [
     {
       "tag": "v2.0.0",
-      "downloads": 8,
+      "downloads": 11,
       "published": "2026-12-27T11:17:34Z",
       "preview": false,
       "body": "**English**\n\nNew: the **Control center**\n- **Automation:** switch to a saved profile by time of day, or while a game is in front. The previous lighting returns afterwards\n- **Zones:** give each zone of a device its own effect\n- **Backup:** export your lighting to a file and restore it. RGB Hub shows what will change first, and keeps a recovery copy. The file contains the paths of the games in your rules, so check it before you share it\n- **Health:** see the connection, and when each device last got a command\n- **Animation limit:** 15, 30 or 60 pictures per second\n\nBetter:\n- Still lighting needs less work in the background\n- The startup setting shows its real state, also when the task is disabled or cannot be read\n- Damaged settings and a browser that does not open no longer stop RGB Hub\n- A version that was withdrawn is no longer offered as an update\n\nDownload `RGB_Hub_Setup_2.0.0.exe` below and run it: it finds your installed version and updates it. Your settings are kept. You need 64-bit Windows 10 or 11 and administrator rights. The installer is not code-signed, so Windows SmartScreen may show a warning. RAM lighting also needs the [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) driver.\n\nLighting has been checked on one PC so far; its devices are listed in the [README](https://github.com/danono-studio/RGB-LazyHub#good-to-know). Reports about other hardware are welcome.\n\n**繁體中文**\n\n全新的**控制中心**：\n- **自動化：** 依時段，或在玩指定遊戲時，自動換成你存好的設定檔，結束後恢復原本的燈光\n- **分區：** 讓裝置的每個分區有自己的燈效\n- **備份：** 把燈效匯出成檔案，之後可以還原。還原前會先列出差異，並保留一份回復用備份。檔案包含規則中的遊戲路徑，分享前請先檢查\n- **健康：** 查看連線狀態，以及每個裝置最後收到指令的時間\n- **動畫上限：** 可選每秒 15、30 或 60 張\n\n改善：\n- 靜態燈效在背景的負擔更低\n- 開機啟動的設定會顯示真實狀態，工作排程被停用或讀不到時也會正確顯示\n- 設定檔損壞或瀏覽器打不開時，RGB Hub 不會再停止運作\n- 已撤回的版本不會再顯示成可更新\n\n下載下方的 `RGB_Hub_Setup_2.0.0.exe` 並執行，它會自己找到已安裝的版本並更新，設定會保留。需要 64 位元的 Windows 10 或 11 和管理員權限。安裝檔沒有數位簽章，Windows SmartScreen 可能會跳出警告。記憶體燈光需另外安裝 [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) 驅動程式。\n\n燈光目前只在一台電腦上實際確認過，裝置列在[說明文件](https://github.com/danono-studio/RGB-LazyHub/blob/main/README.zh-TW.md)。歡迎回報其他硬體的使用情況。\n\nSHA-256: `e2d5cd78acb6b469390535d6fbe8eaf5af19e470d24abe2c17190a71b47eff88`\n",
-      "checked": "2026-12-27T14:58:39.022Z"
+      "checked": "2026-12-27T15:21:34.877Z"
     },
     {
       "tag": "v1.3.2",
@@ -104,7 +104,7 @@
       "published": "2026-12-24T00:45:45Z",
       "preview": false,
       "body": "**English**\n\n- **Easier updates:** the installer finds the folder of your installed version by itself and updates it there, also when its entry in the Windows list of programs is lost\n- **Cleaner uninstall:** choose whether to keep your lighting settings and the OpenRGB settings. The program, its shortcuts and the automatic start are removed completely. Both boxes are checked at first, so nothing of yours is deleted unless you uncheck it. The PawnIO driver is separate and stays\n\nThe lighting itself works as in 1.3.1.\n\nDownload `RGB_Hub_Setup_1.3.2.exe` below and run it. Your settings are kept. You need 64-bit Windows 10 or 11 and administrator rights. The installer is not code-signed, so Windows SmartScreen may show a warning. RAM lighting also needs the [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) driver.\n\n**繁體中文**\n\n- **更新更簡單：** 安裝程式會自己找到舊版的資料夾並直接更新，就算 Windows 的程式清單裡沒有紀錄也會去找\n- **解除安裝更乾淨：** 可以勾選要不要保留燈效設定和 OpenRGB 的設定。程式、捷徑和開機自動啟動都會完全移除。兩個選項預設都打勾，沒有取消打勾就不會刪除你的資料。PawnIO 驅動程式是另外安裝的，不會移除\n\n燈光功能和 1.3.1 相同。\n\n下載下方的 `RGB_Hub_Setup_1.3.2.exe` 並執行即可，設定會保留。需要 64 位元的 Windows 10 或 11 和管理員權限。安裝檔沒有數位簽章，Windows SmartScreen 可能會跳出警告。記憶體燈光需另外安裝 [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) 驅動程式。\n\nSHA-256: `48835bc083eaaf1ed8b3ab503475e4b16ac85a1a946ee33d38700bdf7fa09c06`\n",
-      "checked": "2026-12-27T14:58:39.022Z"
+      "checked": "2026-12-27T15:21:34.877Z"
     },
     {
       "tag": "v1.3.1",
@@ -112,7 +112,7 @@
       "published": "2026-12-24T00:30:45Z",
       "preview": false,
       "body": "**English**\n\nFixed:\n- A very long profile name no longer hides the Load, Save as and Delete buttons. New names can have up to 40 characters\n- Choosing the effect that a device already shows no longer stops it from following all devices\n- The selected profile stays selected after you change the language\n- RGB Hub now looks for a new version once a day, not at every start (an hour later again if that fails)\n- Devices with the same name keep their own LED counts. Counts you already set still work\n\nIf a device stopped following the others in an older version, select it and click **Follow all again**.\n\nDownload `RGB_Hub_Setup_1.3.1.exe` below and run it over the old version. Your settings are kept. You need 64-bit Windows 10 or 11 and administrator rights. The installer is not code-signed, so Windows SmartScreen may show a warning. RAM lighting also needs the [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) driver.\n\n**繁體中文**\n\n修正：\n- 設定檔名稱很長時，「載入、另存、刪除」按鈕不會再消失。新名稱最多 40 個字\n- 點選裝置正在使用的燈效，不會再讓它脫離「跟隨全部」\n- 切換語言後，會保留你選取的設定檔\n- 每天只查詢一次新版本，不再每次啟動都查（失敗時一小時後再試）\n- 同名的裝置會分開記錄燈數，之前設定的燈數仍然有效\n\n如果有裝置在舊版時脫離了「跟隨全部」，選取它，再按「改回跟隨全部」即可。\n\n下載下方的 `RGB_Hub_Setup_1.3.1.exe`，直接安裝在舊版上即可，設定會保留。需要 64 位元的 Windows 10 或 11 和管理員權限。安裝檔沒有數位簽章，Windows SmartScreen 可能會跳出警告。記憶體燈光需另外安裝 [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) 驅動程式。\n\nSHA-256: `65cda1709ed32959a3d0cb377e28fbf3dd1b787e68b7ae7bb2d6489e09dddf74`\n",
-      "checked": "2026-12-27T14:58:39.022Z"
+      "checked": "2026-12-27T15:21:34.877Z"
     },
     {
       "tag": "v1.3.0",
@@ -120,7 +120,7 @@
       "published": "2026-12-23T14:57:43Z",
       "preview": false,
       "body": "**English**\n\n![RGB Hub 1.3.0 in dark mode](https://raw.githubusercontent.com/danono-studio/RGB-LazyHub/v1.3.0/docs/dark.png)\n\nNew look:\n- A calmer black, white and gray design, in which the light is the only color\n- A glowing bar across the window shows the current effect live\n- Every effect and scene button shows a sample of its light\n- More devices fit in the list\n\nNew:\n- Choose the installation folder. The installer protects it, so that other programs cannot replace RGB Hub, which can run as administrator. Places that any program can change, such as the desktop, are refused\n- **Uninstall RGB Hub** shortcut in the program folder\n- A notification when a newer version is out. RGB Hub asks GitHub for the version number once a day, and never downloads or installs anything by itself. You can turn this off in Settings\n\nFixed:\n- The window no longer flickers when you switch between light and dark\n- A maximized window stays maximized after it was hidden in the tray\n- Long names and error messages no longer push buttons out of the window\n- Wrong LED counts are marked instead of being ignored\n\nDownload `RGB_Hub_Setup_1.3.0.exe` below and run it over the old version. Your settings are kept, and an update stays in the same folder; to move RGB Hub, uninstall it first. You need 64-bit Windows 10 or 11 and administrator rights. The installer is not code-signed, so Windows SmartScreen may show a warning. RAM lighting also needs the [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) driver.\n\nLighting has been checked on one PC so far; its devices are listed in the [README](https://github.com/danono-studio/RGB-LazyHub#good-to-know). Reports about other hardware are welcome.\n\n**繁體中文**\n\n全新介面：\n- 改成沉穩的黑、白、灰，畫面上只有燈光有顏色\n- 橫跨視窗的發光燈條，即時顯示目前的燈效\n- 每個燈效和情境按鈕都直接畫出燈光的樣子\n- 裝置清單一次能看到更多裝置\n\n新功能：\n- 可以自己選安裝資料夾。安裝程式會保護它，避免其他程式替換可能以管理員權限執行的 RGB Hub；桌面這類任何程式都能更改的位置不能選\n- 安裝資料夾裡有「解除安裝 RGB Hub」捷徑\n- 有新版本時會通知你。RGB Hub 每天向 GitHub 查詢一次版本號碼，不會自己下載或安裝，也可以在設定裡關閉\n\n修正：\n- 切換明亮和暗色時，視窗不再閃爍\n- 最大化的視窗縮到系統匣後再打開，會維持最大化\n- 很長的名稱或錯誤訊息不會再把按鈕擠出視窗\n- 燈數填錯時會標示出來，不再直接忽略\n\n下載下方的 `RGB_Hub_Setup_1.3.0.exe`，直接安裝在舊版上即可，設定會保留。更新會裝在原本的資料夾，想換位置請先解除安裝。需要 64 位元的 Windows 10 或 11 和管理員權限。安裝檔沒有數位簽章，Windows SmartScreen 可能會跳出警告。記憶體燈光需另外安裝 [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) 驅動程式。\n\n燈光目前只在一台電腦上實際確認過，裝置列在[說明文件](https://github.com/danono-studio/RGB-LazyHub/blob/main/README.zh-TW.md)。歡迎回報其他硬體的使用情況。\n\nSHA-256: `9ccf8ca4abd941de649a8a301c165ccfb02b3668efb879a33fc04efc7dc9166e`\n",
-      "checked": "2026-12-27T14:58:39.022Z"
+      "checked": "2026-12-27T15:21:34.877Z"
     },
     {
       "tag": "v1.2.0",
@@ -128,7 +128,7 @@
       "published": "2026-12-23T10:46:05Z",
       "preview": false,
       "body": "**English**\n\nSecurity (please update):\n- Other programs can no longer use environment variables such as `TCLLIBPATH` to make RGB Hub load code as administrator\n- Web pages can no longer open the RGB Hub window through its local port\n- The administrator prompt no longer comes back every few seconds when OpenRGB keeps stopping\n\nLighter:\n- OpenRGB runs without its hidden window, which used about 140 MB of memory in our test\n- Started with Windows, RGB Hub uses about 16 MB until you open its window (about 60 MB before)\n\nNew and improved:\n- Simplified Chinese\n- Optional: turn the lights off while the PC is locked\n- Lighting is set up again after the PC wakes from sleep\n- RGB Hub asks before a scene replaces the effects of single devices, and before a profile is overwritten\n- **Copy diagnostics** in Settings, for problem reports\n- License texts of all included software\n\nDownload `RGB_Hub_Setup_1.2.0.exe` below and run it over the old version. Your settings are kept. You need 64-bit Windows 10 or 11 and administrator rights. The installer is not code-signed, so Windows SmartScreen may show a warning. RAM lighting also needs the [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) driver.\n\nRunning OpenRGB without its window has not been tested with real lighting hardware yet. If a device stops responding after the update, please open an issue; version 1.1.0 is still available.\n\n**繁體中文**\n\n資安（建議更新）：\n- 其他程式無法再利用 `TCLLIBPATH` 之類的環境變數，讓 RGB Hub 以管理員權限載入程式碼\n- 網頁無法再透過本機連接埠叫出 RGB Hub 視窗\n- OpenRGB 一直停止時，不會再每隔幾秒跳出管理員確認\n\n更省資源：\n- OpenRGB 不再建立隱藏視窗，實測約省 140 MB 記憶體\n- 開機自動啟動後，打開視窗前只用約 16 MB（之前約 60 MB）\n\n新增與改善：\n- 簡體中文\n- 可以選擇在鎖定電腦時關燈\n- 電腦從睡眠喚醒後，會重新設定燈光\n- 情境要換掉單一裝置的燈效，或設定檔要被覆蓋時，會先詢問\n- 設定裡新增「複製診斷資訊」，方便回報問題\n- 附上所有內含軟體的授權條款\n\n下載下方的 `RGB_Hub_Setup_1.2.0.exe`，直接安裝在舊版上即可，設定會保留。需要 64 位元的 Windows 10 或 11 和管理員權限。安裝檔沒有數位簽章，Windows SmartScreen 可能會跳出警告。記憶體燈光需另外安裝 [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) 驅動程式。\n\nOpenRGB 無視窗模式還沒有接上真實的燈光裝置測試過。更新後如果有裝置沒反應，歡迎回報；1.1.0 仍然可以下載。\n\nSHA-256: `1b323bc4d0d5f9992ac0f04bff67f277937c0e2760c314cee907b88d6c81e62b`\n",
-      "checked": "2026-12-27T14:58:39.022Z"
+      "checked": "2026-12-27T15:21:34.877Z"
     },
     {
       "tag": "v1.1.0",
@@ -136,17 +136,17 @@
       "published": "2026-12-08T00:19:00Z",
       "preview": false,
       "body": "**English**\n\n- English and Traditional Chinese interface, with light and dark themes\n- 32 lighting effects\n- Whole-keyboard colour for the ROG Azoth X\n- Devices found late during startup are now picked up automatically\n- Installs to Program Files, so ordinary programs cannot change files that run as administrator\n- Damaged settings no longer stop the app from starting\n\nDownload `RGB_Hub_Setup_1.1.0.exe` below and run it (64-bit Windows, administrator rights needed). The installer is not code-signed, so Windows SmartScreen may show a warning. RAM lighting also needs the [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) driver.\n\n**繁體中文**\n\n- 介面支援英文與繁體中文，可切換明暗外觀\n- 32 種燈光效果\n- 支援 ROG Azoth X 鍵盤（整把同一顏色）\n- 啟動時較晚偵測到的裝置會自動加入\n- 改裝在 Program Files，一般程式無法更改以管理員身分執行的檔案\n- 設定檔損壞時仍能正常啟動\n\n下載下方的 `RGB_Hub_Setup_1.1.0.exe` 執行即可（64 位元 Windows，需要管理員權限）。安裝檔沒有數位簽章，Windows SmartScreen 可能會跳出警告。記憶體燈光需另外安裝 [PawnIO](https://github.com/namazso/PawnIO.Setup/releases) 驅動程式。\n\nSHA-256: `4dcf2fe1dfc9d89115a6402da7ee80447fbc6579f45d32d10a42d23fe52a2219`\n\n",
-      "checked": "2026-12-27T14:58:39.022Z"
+      "checked": "2026-12-27T15:21:34.877Z"
     }
   ],
   "danono-mic": [
     {
       "tag": "v3.4.4",
-      "downloads": 10,
+      "downloads": 13,
       "published": "2026-12-26T16:17:49Z",
       "preview": false,
       "body": "- 覆蓋或刪除自己存的 EQ 音色前，會先詢問。\n- 更新完成後自動刪除用過的安裝檔，省硬碟空間。\n\n已通過 42 項模擬檢查。確認視窗未實際操作測試。安裝檔未簽署數位簽章。\n",
-      "checked": "2026-12-27T14:58:39.749Z"
+      "checked": "2026-12-27T15:21:35.880Z"
     },
     {
       "tag": "v3.4.3",
@@ -154,7 +154,7 @@
       "published": "2026-12-26T16:00:10Z",
       "preview": false,
       "body": "本次修正 5 個與靜音、裝置切換和錄音相關的問題。\n\n- 閒置自動靜音後按麥克風上的按鈕解除，不會再立刻被靜音。\n- 按鍵通話中切換麥克風時，原本那支會還原成按鍵通話接手前的狀態。\n- 視窗縮到系統匣時，已經按著的通話鍵要放開再按才會開麥。\n- 自動校準不再清掉尚未匯出的試錄。\n- 指定的麥克風重新插回後會自動切回。\n\n已通過 40 項模擬回歸檢查。未用實體麥克風測試。安裝檔未簽署數位簽章。\n",
-      "checked": "2026-12-27T14:58:39.749Z"
+      "checked": "2026-12-27T15:21:35.880Z"
     },
     {
       "tag": "v3.4.2",
@@ -162,7 +162,7 @@
       "published": "2026-12-26T02:07:15Z",
       "preview": false,
       "body": "本次修正 5 個與靜音、裝置切換和增益校準相關的問題。\n\n- 校準時手動靜音會中止校準，保留最新靜音狀態。\n- 切換麥克風時終止舊校準，避免將原裝置的增益和靜音套用到新裝置。\n- 關閉按鍵通話時，不再將前一支麥克風的狀態套到目前裝置。\n- 自動靜音後，只有同一連線且使用者未另行變更靜音時才會自動恢復。\n- 切換按住說話和按住靜音模式時立即重新判斷按鍵狀態。\n\n已通過 23 項模擬回歸檢查與 Windows 原地升級驗證。未進行實機錄音、USB 拔插或實際鎖屏測試。安裝檔未簽署數位簽章。",
-      "checked": "2026-12-27T14:58:39.749Z"
+      "checked": "2026-12-27T15:21:35.880Z"
     },
     {
       "tag": "v3.4.1",
@@ -170,7 +170,7 @@
       "published": "2026-12-24T04:29:45Z",
       "preview": false,
       "body": "更新後開始功能表、桌面和工作列的圖示會跟著換新；已釘選在工作列的圖示維持原本那一個，不會多出新的。",
-      "checked": "2026-12-27T14:58:39.749Z"
+      "checked": "2026-12-27T15:21:35.880Z"
     },
     {
       "tag": "v3.4.0",
@@ -178,7 +178,7 @@
       "published": "2026-12-24T00:51:54Z",
       "preview": false,
       "body": "安裝更新版會自動找到原本的位置直接覆蓋。解除安裝可以勾選是否保留設定，其他檔案清除乾淨。",
-      "checked": "2026-12-27T14:58:39.749Z"
+      "checked": "2026-12-27T15:21:35.880Z"
     },
     {
       "tag": "v3.3.1",
@@ -186,7 +186,7 @@
       "published": "2026-12-23T16:40:03Z",
       "preview": false,
       "body": "修正：關閉按鍵通話後麥克風停在靜音；麥克風開不起來時錄音卡住；匯入非本軟體的設定檔會清掉設定；損壞的設定檔讓視窗打不開；設定檔頁的快捷鍵沒有更新。",
-      "checked": "2026-12-27T14:58:39.749Z"
+      "checked": "2026-12-27T15:21:35.880Z"
     },
     {
       "tag": "v3.3.0",
@@ -194,7 +194,7 @@
       "published": "2026-12-23T15:38:14Z",
       "preview": false,
       "body": "換了新圖示：暴龍對著麥克風。功能和 3.2.0 相同。",
-      "checked": "2026-12-27T14:58:39.749Z"
+      "checked": "2026-12-27T15:21:35.880Z"
     },
     {
       "tag": "v3.2.0",
@@ -202,17 +202,27 @@
       "published": "2026-12-23T15:29:59Z",
       "preview": false,
       "body": "第一個公開版本。\n\n- 黑黃配色的新介面\n- PD200X 完整控制；其他麥克風可靜音、調增益、看音量、試錄\n- 按鍵通話、自動靜音、自動校準增益、內建更新\n\n下載 `Danono_Mic_Setup_3.2.0.exe` 安裝。安裝檔沒有數位簽章，SmartScreen 出現時按「其他資訊」→「仍要執行」。\n",
-      "checked": "2026-12-27T14:58:39.749Z"
+      "checked": "2026-12-27T15:21:35.880Z"
     }
   ],
   "danono-remote": [
     {
       "tag": "v1.0.0",
-      "downloads": 2,
+      "downloads": 5,
       "published": "2026-12-27T10:22:26Z",
       "preview": false,
       "body": "Danono Remote 1.0.0，第一個公開版本。\n\n勾選要用手機接續的 Claude Code 對話，按一下就全部開啟 Remote Control。\n\n- 自動略過已連線的對話、有草稿的對話和同名的對話。\n- 跑完會列出成功幾個，以及沒成功的原因。\n- 可以先「試跑」，不會送出任何東西。\n- 可選擇登入 Windows 後自動執行。\n\n**下載：** `Danono_Remote_1.0.0.zip`，解壓縮後打開 `DanonoRemote.exe`。需要 64 位元 Windows 10 或 11，以及 Claude 桌面版。\n\n**測試情況：** 最終版在模擬視窗通過 35 項自動測試和 14 項點擊測試。介面改版前的版本曾在真的 Claude 對一個對話試跑成功，更早的版本曾實際開啟多個對話；這個最終版還沒有逐一實測真的送出指令。只在一台 Windows 11 電腦上測過，建議先按「試跑」。\n\n非官方工具，與 Anthropic 無關。程式沒有數位簽章，SmartScreen 可能會先擋一下。\n\nSHA256（zip）：`fab2c265004df8c115e8b76e332705f07dc18ac9f517e4d120a56d5102da7270`\n\n授權：[MIT](https://github.com/danono-studio/Danono-Remote/blob/main/LICENSE)\n",
-      "checked": "2026-12-27T14:58:40.131Z"
+      "checked": "2026-12-27T15:21:36.938Z"
+    }
+  ],
+  "danono-gear": [
+    {
+      "tag": "v1.9.0",
+      "downloads": 0,
+      "published": "2026-12-27T15:15:19Z",
+      "preview": false,
+      "body": "## 繁體中文\n第一個公開版本。滑鼠、鍵盤、耳機和麥克風，一個程式控制。\n\n- **滑鼠**：Razer Basilisk V3 Pro（接線或 Mouse Dock Pro）的按鍵、DPI、輪詢率、滾輪、巨集和設定檔。\n- **12 種動態燈效**：滑鼠、底座和 PD200X 燈環可以一起變，其中兩種會跟著說話的音量動。\n- **麥克風與輸出**：PD200X 完整控制，其他麥克風基本控制，也能調整和切換喇叭、耳機。\n- **鍵盤**：ROG Azoth X 的燈效與狀態。\n- **裝置辨識**：認得滑鼠和鍵盤各 100 款、麥克風和耳麥各 50 款。\n\n實機只在一台電腦上測過 Basilisk V3 Pro、Mouse Dock Pro 和 PD200X。ROG Azoth X 的燈效寫入只通過模擬測試。安裝檔未簽署數位簽章。\n\n## English\nFirst public release. One app for your mouse, keyboard, headset and microphone.\n\n- **Mouse**: buttons, DPI, polling rate, scroll wheel, macros and profiles for the Razer Basilisk V3 Pro (cable or Mouse Dock Pro).\n- **12 animated effects**: the mouse, dock and PD200X light ring can change together, and two effects follow your voice level.\n- **Microphone and output**: full PD200X control, basic control for other microphones, and volume and switching for speakers and headphones.\n- **Keyboard**: lighting and status for the ROG Azoth X.\n- **Device detection**: recognizes 100 mice, 100 keyboards, 50 microphones and 50 headsets.\n\nTested on real hardware on one PC only, with the Basilisk V3 Pro, Mouse Dock Pro and PD200X. Changing ROG Azoth X lighting has only been tested in simulation. The installer is unsigned.\n",
+      "checked": "2026-12-27T15:21:33.788Z"
     }
   ]
 }
