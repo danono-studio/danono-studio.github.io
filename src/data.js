@@ -45,11 +45,11 @@ module.exports = [
   {
     slug: 'danono-gear', repo: 'Danono-Gear', name: 'Danono Gear',
     langs: '繁中／簡中／EN／日文', icon: 'img/danono-gear-icon.png',
-    summary: '滑鼠、鍵盤、耳機和麥克風，一個程式控制。非 Razer、ASUS、Maono 官方產品。',
-    intro: '用一個程式調整滑鼠按鍵與燈光、鍵盤、麥克風和聲音輸出。沒有廣告，不用帳號。非 Razer、ASUS、Maono 官方產品。',
+    summary: '滑鼠、鍵盤、麥克風和整台電腦的 RGB 燈光，一個程式控制。非 Razer、ASUS、Maono 官方產品。',
+    intro: '用一個程式調整滑鼠、鍵盤、麥克風、聲音輸出和整台電腦的燈光。沒有廣告，不用帳號。非 Razer、ASUS、Maono 官方產品。',
     before: '完整調整目前支援 Razer Basilisk V3 Pro（接線或 Mouse Dock Pro）、ROG Azoth X 和 Maono PD200X。其他裝置多數只能辨識型號。',
     os: 'Windows 10／11 64 位元。完整調整支援 Basilisk V3 Pro、ROG Azoth X、PD200X。',
-    requires: 'Windows 10 或 11，64 位元。只安裝給目前使用者，不需要系統管理員權限，也不用另外安裝 .NET。',
+    requires: 'Windows 10 或 11，64 位元。安裝本軟體不需要系統管理員權限，也不用另外安裝 .NET；要控制主機板、記憶體和顯示卡的燈光時，會問一次權限。',
     files: [
       { label: '下載安裝版', match: /^Danono_Gear_Setup_([\d.]+)\.exe$/ },
     ],
@@ -61,10 +61,11 @@ module.exports = [
     shotNote: '截圖使用模擬裝置。',
     features: [
       ['滑鼠', '改按鍵、DPI、輪詢率、滾輪手感和巨集，可依程式自動換設定檔。'],
-      ['燈光', '12 種動態燈效，滑鼠、底座和 PD200X 燈環可以一起變。'],
+      ['燈光', '32 種動態燈效。滑鼠、底座、鍵盤、麥克風燈環，以及主機板、記憶體、顯示卡、風扇和燈條可以一起變，也可以各用各的。'],
       ['麥克風與輸出', 'PD200X 完整控制，其他麥克風可做基本控制，也能切換喇叭和耳機。'],
       ['鍵盤', 'ROG Azoth X 的燈效與狀態。'],
       ['裝置辨識', '認得滑鼠和鍵盤各 100 款、麥克風和耳麥各 50 款。'],
+      ['介面', '選單可以收合，模塊可以拖動，介面大小可以調整。套用、取消和刪除後都能復原。'],
     ],
     install: [
       '執行安裝檔，只會安裝給目前使用者，不需要系統管理員權限。',
@@ -72,10 +73,10 @@ module.exports = [
       '更新時直接執行新版安裝檔，設定會保留。',
     ],
     notes: [
-      '實機只在一台電腦上測過：Basilisk V3 Pro 搭配 Mouse Dock Pro，以及 PD200X。',
-      'ROG Azoth X 的燈效寫入只通過模擬測試，第一次使用請留意鍵盤的反應。',
+      '實機只在一台電腦上測過：Basilisk V3 Pro 搭配 Mouse Dock Pro、PD200X、ROG Azoth X，以及 ASUS 主機板、顯示卡和 Corsair 記憶體的燈光。',
+      '主機板、記憶體和顯示卡的燈光由內含的 OpenRGB（GPL 授權）控制，能控制哪些裝置以它支援的為準。記憶體和部分主機板要另外安裝 PawnIO 驅動程式。',
       '動態燈效由程式即時送出，要讓它在背景執行，滑鼠會比較耗電。',
-      '同一個裝置只用一套控制軟體，請先結束 Razer Synapse 或其他燈光軟體。',
+      '同一個裝置只用一套控制軟體，請先結束 Razer Synapse、RGB Hub 或其他燈光軟體。',
       '光敏感者請避免「閃電」和「心跳」燈效。',
       '裝置照片由程式從網路抓取，可以在「裝置」分頁關掉。',
       'Razer、ROG、Maono 等名稱為原公司商標，本程式非其官方產品。',
