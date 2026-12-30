@@ -13,7 +13,7 @@ const apps = require('./src/data.js').map(app => {
   return { ...app, ...r, files };
 });
 const out = path.join(__dirname, 'site');
-const baseURL = 'https://danono-studio.github.io/';
+const baseURL = 'https://danosd.com/';
 const gh = 'https://github.com/danono-studio';
 // 公司 logo（原始檔在 素材\）。各軟體的圖示是從它延伸的，不能拿來代表工作室
 const logo = 'img/logo.png';

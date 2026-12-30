@@ -147,7 +147,7 @@ test('三種語言都有同一批頁面、語言連結與獨立分享網址',()=
     for(const section of ['','about/','guides/','faq/','verify/','history/','software/',...apps.map(a=>'software/'+a.slug+'/')]){
       const html=pages.get(folder+section+'index.html');
       assert.ok(html.includes('class="languages"'));
-      assert.ok(html.includes('rel="canonical" href="https://danono-studio.github.io/'+folder+section+'"'));
+      assert.ok(html.includes('rel="canonical" href="https://danosd.com/'+folder+section+'"'));
       assert.ok(!html.includes('/en/img/'));
     }
   }
@@ -169,7 +169,7 @@ test('三語 RSS 含全部發版及各款獨立來源，不含尚未發版的軟
   for(const dir of ['','zh-cn/','en/']){
     const xml=pages.get(dir+'rss.xml');
     assert.equal(xml.match(/<item>/g).length,Object.values(history).flat().length);
-    assert.ok(xml.includes('https://danono-studio.github.io/'+dir+'rss.xml'));
+    assert.ok(xml.includes('https://danosd.com/'+dir+'rss.xml'));
     assert.match(xml,/<pubDate>[^<]+GMT<\/pubDate>/);
     for(const app of apps) {
       const feed=pages.get(dir+'software/'+app.slug+'/rss.xml');

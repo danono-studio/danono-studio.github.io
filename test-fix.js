@@ -7,7 +7,7 @@ const { englishRelease, localize } = require('./src/locales');
 const { feeds } = require('./src/updates');
 const history = require('./src/history.json');
 const apps = require('./src/data').filter(a=>!a.soon);
-const base = 'https://danono-studio.github.io/';
+const base = 'https://danosd.com/';
 const read = file=>fs.readFileSync(path.join(__dirname,file),'utf8');
 
 test('三款軟體依版本讀取英文，首頁與時間軸、RSS 共用內容', t=>{
