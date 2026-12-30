@@ -138,6 +138,7 @@
   "請一次選取一個檔案。": "Select one file at a time.",
   "檢查碼未通過驗證，請勿執行。請核對版本與檔案，若仍不符請到 GitHub Issues 回報。": "Checksum mismatch. Do not run the file. Check the version and report persistent mismatches on GitHub Issues.",
   "檔案大小不符，未計算檢查碼。請勿執行，請確認版本或下載是否完整。": "Unexpected file size. Checksum skipped. Do not run the file. Check the version and download.",
+  "正在讀取檔案…": "Reading file…",
   "正在本機計算 SHA-256…": "Computing SHA-256 locally…",
   "實際 SHA-256：": "Actual SHA-256: ",
   "✓ 檢查碼相符": "✓ Checksum matched",

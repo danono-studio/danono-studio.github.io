@@ -55,14 +55,65 @@
   const select = box.querySelector('select'), input = box.querySelector('input');
   const drop = box.querySelector('.drop'), result = box.querySelector('output');
   if (files.some(f => f.name === params.get('file'))) select.value = params.get('file');
-  let task = 0;
+  const progress = document.createElement('progress');
+  // Keep frequent percentage changes out of the live status message.
+  const percent = document.createElement('span');
+  percent.setAttribute('aria-hidden','true');
+  progress.max = 100;
+  progress.hidden = true;
+  result.after(progress);
+  let task = 0, reader;
+  function reset() {
+    task++;
+    reader?.cancel().catch(() => {});
+    reader = null;
+    report('','');
+    return task;
+  }
   function report(state,text) {
+    progress.hidden = state !== 'busy';
     result.className = state;
     result.textContent = text;
   }
-  select.onchange = () => { task++; report('',''); };
+  select.onchange = reset;
+  function updateProgress(value) {
+    progress.value = value;
+    percent.textContent = ' ' + value + '%';
+  }
+  async function readFile(file,id) {
+    const label = '正在讀取檔案…';
+    progress.setAttribute('aria-label',label);
+    report('busy',label);
+    result.append(percent);
+    updateProgress(0);
+    if (typeof file.stream !== 'function') {
+      const buffer = await file.arrayBuffer();
+      if (id === task) updateProgress(100);
+      return buffer;
+    }
+    const bytes = new Uint8Array(file.size);
+    const streamReader = file.stream().getReader();
+    reader = streamReader;
+    let offset = 0;
+    try {
+      while (true) {
+        const {done,value} = await streamReader.read();
+        if (id !== task) return;
+        if (done) break;
+        bytes.set(value,offset);
+        offset += value.length;
+        const valueRead = Math.floor(offset / file.size * 100);
+        if (valueRead !== progress.value) updateProgress(valueRead);
+      }
+      if (offset !== file.size) throw new Error('Incomplete file');
+      return bytes;
+    } finally {
+      streamReader.releaseLock();
+      if (reader === streamReader) reader = null;
+    }
+  }
   async function verify(list) {
-    const id = ++task;
+    const id = reset();
     const file = list[0];
     if (!file || list.length !== 1) return report('bad','請一次選取一個檔案。');
     const candidates = files.filter(f => !select.value || f.name === select.value);
@@ -70,9 +121,13 @@
     if (!candidates.some(f => f.size === file.size)) {
       return report('bad','檔案大小不符，未計算檢查碼。請勿執行，請確認版本或下載是否完整。');
     }
-    report('busy','正在本機計算 SHA-256…');
     try {
-      const bytes = await file.arrayBuffer();
+      const bytes = await readFile(file,id);
+      if (id !== task) return;
+      const hashing = '正在本機計算 SHA-256…';
+      progress.removeAttribute('value');
+      progress.setAttribute('aria-label',hashing);
+      report('busy',hashing);
       const digest = await crypto.subtle.digest('SHA-256',bytes);
       if (id !== task) return;
       const sha = [...new Uint8Array(digest)].map(x=>x.toString(16).padStart(2,'0')).join('');

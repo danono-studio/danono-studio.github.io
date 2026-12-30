@@ -1,0 +1,55 @@
+.copy-toast,.ui-tip{
+  position:fixed;inset:auto;z-index:1000;margin:0;pointer-events:none;
+  width:max-content;max-width:calc(100% - 16px);overflow-wrap:anywhere;
+  background:#191710;color:var(--gold2);border:1px solid #d9b67580;
+  border-radius:9px;box-shadow:0 4px 16px #0008;font-size:14px;line-height:1.5
+}
+.copy-toast{
+  bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;
+  transform:translateX(-50%);padding:9px 18px
+}
+.copy-toast:empty{opacity:0}
+.ui-tip{top:0;left:0;padding:5px 10px;max-width:min(24rem,100% - 16px);font-size:13px}
+
+.verify progress{
+  display:block;width:100%;height:8px;margin-top:10px;
+  border:none;border-radius:8px;overflow:hidden;appearance:none;
+  background:#ffffff20;accent-color:var(--gold)
+}
+.verify progress::-webkit-progress-bar{background:transparent}
+.verify progress::-webkit-progress-value{background:var(--metal)}
+.verify progress::-moz-progress-bar{background:var(--metal)}
+.verify progress:indeterminate{
+  background:linear-gradient(100deg,#ffffff15 20%,var(--gold) 50%,#ffffff15 80%) 50% 0/200% 100%;
+}
+.verify progress:indeterminate::-moz-progress-bar{background:transparent}
+@media(prefers-reduced-motion:no-preference){
+  .verify progress:indeterminate{animation:hashing 1s ease-in-out infinite alternate}
+  @keyframes hashing{from{background-position:0 0}to{background-position:100% 0}}
+}
+
+@media(max-width:860px){
+  body button,.features button,.mobile button,.copy,.btn,.guide a,.alert-actions a,
+  .languages a,.enhanced .brand,.enhanced .quick,.enhanced .menu,.bell,.tabs label,
+  .alerts label,.footer-rss,.feed-picker select{
+    min-width:44px;min-height:44px
+  }
+  .enhanced .brand{justify-content:center}
+  .enhanced .quick span{white-space:pre}
+  .enhanced .wrap{gap:2px;padding-inline:6px}
+  .enhanced .quick{margin-right:0}
+  .languages a{padding-inline:0}
+}
+@media(max-width:439px){
+  header.enhanced .brand span{display:none}
+}
+@media(max-width:529px){
+  .enhanced .quick span{display:none}
+  .enhanced .quick{text-transform:capitalize;justify-content:center}
+}
+@media(max-width:349px){
+  .enhanced .wrap{gap:0;padding-inline:0}
+  .enhanced .languages{padding:0;border:0}
+  .enhanced .quick{font-size:11px}
+  .enhanced .brand{min-width:30px;flex:0 1 44px}
+}

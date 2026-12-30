@@ -1,0 +1,42 @@
+/* 質感與動態（依 UI/UX 名詞：緩動、肯伯恩斯、接近法則、麵包屑） */
+:root{--ease:cubic-bezier(.22,.8,.24,1)}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.26s;animation-timing-function:var(--ease)}
+
+/* 緩動：全站用同一條曲線，起步快、收尾慢 */
+.btn,.card,.view,.tabs label,.links a,.textlinks a,nav a,.languages a{transition-timing-function:var(--ease)}
+.home h1,.intro,.stage,.done{animation-duration:.42s;animation-timing-function:var(--ease)}
+dialog[open]{animation:pop .3s var(--ease)}
+dialog::backdrop{backdrop-filter:blur(6px)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+
+/* 首頁主截圖：很慢地推近再拉回 */
+.stage .view{overflow:hidden}
+.stage .view img{animation:fade .22s var(--ease),ken 18s ease-in-out .22s infinite alternate;transform-origin:50% 40%}
+@keyframes ken{from{transform:scale(1)}to{transform:scale(1.045)}}
+.stage .view:hover img,.stage .view:focus-visible img{animation-play-state:paused}
+
+/* 麵包屑 */
+.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:0 6px}
+.crumb a{display:inline-flex;align-items:center;min-height:32px}
+
+/* 接近法則：同一組靠近，不同組拉開 */
+.stage h2+.meta{margin-top:2px}
+.stage .points{margin-block:18px 20px}
+.stage .points li+li{margin-top:8px}
+.stage .req{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.stage .req+.links{margin-top:6px}
+
+/* 質感：卡片上緣一道金色反光 */
+.card{box-shadow:inset 0 1px 0 #f0d79a1f,0 18px 36px -24px #000}
+@media(hover:hover){.card:hover{box-shadow:inset 0 1px 0 #f0d79a55,0 24px 44px -22px #000}}
+section h2{text-wrap:balance}
+
+@media(prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  .stage .view img{animation:none}
+}
+
+/* 英文語言清單太長會把三欄卡片撐出畫面 */
+.card .langs{white-space:normal}
+@media(min-width:861px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}

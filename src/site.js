@@ -124,17 +124,34 @@ for (const gallery of document.querySelectorAll('.gallery')) {
   }, { passive: false });
 }
 
+let toast, toastTimer;
+function showCopyToast() {
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.className = 'copy-toast';
+    toast.setAttribute('role','status');
+    toast.setAttribute('aria-atomic','true');
+    document.body.append(toast);
+  }
+  clearTimeout(toastTimer);
+  toast.textContent = '';
+  toastTimer = setTimeout(() => {
+    toast.textContent = '✓ 已複製';
+    toastTimer = setTimeout(() => { toast.textContent = ''; }, 2000);
+  }, 40);
+}
+
 for (const button of document.querySelectorAll('.mobile button,.copy')) {
   button.hidden = false;
   const label = button.textContent;
   let timer;
-  button.setAttribute('aria-live','polite');
   button.onclick = async () => {
     const code = button.previousElementSibling;
     const value = button.classList.contains('copy')
       ? (code.querySelector('span') || code).textContent : location.href;
     try {
       await navigator.clipboard.writeText(value);
+      showCopyToast();
       button.textContent = '✓ 已複製';
       button.classList.add('done');
       clearTimeout(timer);
@@ -147,3 +164,67 @@ for (const button of document.querySelectorAll('.mobile button,.copy')) {
     }
   };
 }
+
+// The alerts dialog is inserted after this script.
+document.addEventListener('DOMContentLoaded', () => {
+  const targets = document.querySelectorAll('.gallery figcaption button,.view,.shot,dialog button[aria-label],.bell');
+  if (!targets.length) return;
+  const quick = header.querySelector('.quick');
+  if (document.documentElement.lang === 'en' && quick?.textContent === 'Download safety') {
+    const prefix = document.createElement('span');
+    prefix.textContent = 'Download ';
+    quick.replaceChildren(prefix, 'safety');
+    quick.setAttribute('aria-label','Download safety');
+  }
+
+  const hover = matchMedia('(hover: hover) and (pointer: fine)');
+  const tip = document.createElement('div');
+  tip.className = 'ui-tip';
+  tip.setAttribute('aria-hidden','true'); // Controls already have accessible names.
+  if (tip.showPopover) tip.popover = 'manual';
+  let active;
+  function hide() {
+    if (!active) return;
+    tip.remove();
+    active = null;
+  }
+  function show(target, label) {
+    if (!hover.matches || active === target) return;
+    hide();
+    active = target;
+    tip.textContent = label;
+    (target.closest('dialog') || document.body).append(tip);
+    tip.showPopover?.();
+    position();
+  }
+  function position() {
+    if (!active) return;
+    const rect = active.getBoundingClientRect();
+    const {clientWidth:w, clientHeight:h} = document.documentElement;
+    if (rect.bottom <= 0 || rect.top >= h || !rect.width) return hide();
+    const x = rect.left + (rect.width - tip.offsetWidth) / 2;
+    const above = rect.top - tip.offsetHeight - 8;
+    const y = above >= 8 ? above : rect.bottom + 8;
+    tip.style.left = Math.max(8, Math.min(x, w - tip.offsetWidth - 8)) + 'px';
+    tip.style.top = Math.max(8, Math.min(y, h - tip.offsetHeight - 8)) + 'px';
+  }
+  for (const target of targets) {
+    const zoom = target.matches('.view,.shot');
+    const label = zoom ? dialog.getAttribute('aria-label') :
+      target.title || target.getAttribute('aria-label');
+    if (zoom) target.setAttribute('aria-description',label);
+    target.removeAttribute('title');
+    target.addEventListener('pointerenter', e => {
+      if (e.pointerType === 'mouse') show(target,label);
+    });
+    target.addEventListener('focus', () => {
+      if (target.matches(':focus-visible')) show(target,label);
+    });
+    for (const event of ['pointerleave','blur','click']) {
+      target.addEventListener(event, () => { if (target === active) hide(); });
+    }
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+  document.addEventListener('scroll', position, true);
+  window.addEventListener('resize', hide);
+});

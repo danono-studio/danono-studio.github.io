@@ -1,5 +1,6 @@
 (() => {
   const bell=document.querySelector('.bell');
+  const bellLabel=bell.title;
   const dialog=document.querySelector('.alerts');
   const toggle=dialog.querySelector('input');
   const mark=dialog.querySelector('.read-all');
@@ -42,7 +43,7 @@
     const badge=bell.querySelector('span');
     badge.hidden=!total;
     badge.textContent=String(total);
-    bell.setAttribute('aria-label',bell.title+(total?' ('+total+')':''));
+    bell.setAttribute('aria-label',bellLabel+(total?' ('+total+')':''));
     mark.disabled=!total;
   }
   function acknowledge(item){
@@ -83,6 +84,7 @@
     const url=new URL(select.value,link.dataset.base).href;
     try{
       await navigator.clipboard.writeText(url);
+      showCopyToast();
       copy.textContent='✓ '+copy.dataset.done;
       clearTimeout(timeout);
       timeout=setTimeout(()=>{copy.textContent=label;},1800);

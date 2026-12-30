@@ -62,6 +62,10 @@ function page(file, { title, desc, root, current = '', body }) {
     ['verify', '檔案驗證', `${root}verify/index.html`],
     ['safe', '下載須知', `${root}index.html#safe`],
   ].map(([k, t, h]) => `<a href="${h}"${k === current ? ' aria-current="page"' : ''}>${t}</a>`).join('');
+  // 麵包屑：軟體頁和常見問題的內容裡已經有，其餘子頁在這裡統一加
+  const here = { guides:'教學中心', about:'關於我們', log:'更新紀錄', verify:'檔案驗證' }[current];
+  if (here) body = body.replace(/^<div class="wrap[^"]*">/, m => `${m}
+  <div class="crumb"><a href="${root}index.html">首頁</a> / ${here}</div>`);
   const html = `<!doctype html>
 <html lang="zh-Hant-TW">
 <head>
@@ -295,7 +299,7 @@ page('faq/index.html', {
 
 extras.render(page);
 require('./src/studio').studio(page,apps,esc);
-for (const file of ['extras.css','studio.css','locale.js','updates.css','alerts.js']) fs.copyFileSync(path.join(__dirname,'src',file),path.join(out,file));
+for (const file of ['extras.css','studio.css','locale.js','updates.css','alerts.js','ui.css','polish.css']) fs.copyFileSync(path.join(__dirname,'src',file),path.join(out,file));
 for (const [lang] of langs) {
   for (const [source,output] of [['site.js','site.js'],['tools.js','extras.js']]) {
     const script=fs.readFileSync(path.join(__dirname,'src',source),'utf8');

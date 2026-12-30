@@ -57,7 +57,9 @@ function decorate(html,file,root,lang,apps,baseURL) {
     <p class="local-note" data-disabled="${t[18]}">${t[17]}</p>
   </dialog>`;
   html=html.replace('</head>',`<link rel="alternate" type="application/rss+xml" title="${app?.name||'Danono Studio'} RSS" href="${feed}">
-<link rel="stylesheet" href="${shared}updates.css"></head>`)
+<link rel="stylesheet" href="${shared}updates.css">
+<link rel="stylesheet" href="${shared}ui.css">
+<link rel="stylesheet" href="${shared}polish.css"></head>`)
     .replace('<div class="languages"',bell+'<div class="languages"')
     .replace('</footer>',`<a class="footer-rss" href="${root}history/index.html#rss">RSS · ${t[5]}</a></footer>`)
     .replace('</body>',panel+`<script src="${shared}alerts.js"></script></body>`);
