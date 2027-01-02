@@ -4,7 +4,7 @@ const { summarize } = require('./release.js');
 function extras(released, gh, dl, esc) {
   const files = released.flatMap(a => a.files.map((f,i) => ({
     name:f.name, size:f.size, sha:f.sha, url:dl(a,f), slug:a.slug,
-    title:a.name + ' v' + a.version + ' · ' + (i ? '免安裝版 ZIP' : '安裝版 EXE'),
+    title:a.name + ' v' + a.version + ' · ' + (/\.zip$/i.test(f.name) ? '免安裝版 ZIP' : '安裝版 EXE'),
     install:a.slug === 'pc-mate' ? a.install[i] : a.slug === 'danono-mic' ? '執行安裝檔，只會安裝給目前使用者，不需要系統管理員權限。' : [a.before,a.install[0]].filter(Boolean).join(' '),
     issues:gh + '/' + a.repo + '/issues'
   })));

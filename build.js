@@ -95,7 +95,7 @@ ${schema ? `<script type="application/ld+json">${JSON.stringify(schema).replace(
 ${file.startsWith('software/') ? mobile : ''}
 ${body}
 </main>
-<footer><div class="wrap">© 2026 Danono Studio · 各商標屬原公司所有，本站軟體非其官方產品。<a href="${root}faq/index.html#privacy">隱私說明</a> · <a href="${root}faq/index.html#terms">免責聲明</a></div></footer>
+<footer><div class="wrap">© 2026–2027 Danono Studio · 各商標屬原公司所有，本站軟體非其官方產品。<a href="${root}faq/index.html#privacy">隱私說明</a> · <a href="${root}faq/index.html#terms">免責聲明</a></div></footer>
 <dialog aria-label="放大檢視"><button aria-label="關閉">×</button><img alt=""></dialog>
 ${app?.soon ? '' : extras.guide(root)}
 <script src="${root}site.js"></script>

@@ -11,7 +11,7 @@
   "網址可能已變更，請從首頁重新選擇軟體。": "This address may have changed. Choose an app on the home page.",
   "返回首頁": "Home",
   "軟體總覽": "All apps",
-  "© 2026 Danono Studio · 各商標屬原公司所有，本站軟體非其官方產品。": "© 2026 Danono Studio · All trademarks belong to their respective owners. These are independent apps.",
+  "© 2026–2027 Danono Studio · 各商標屬原公司所有，本站軟體非其官方產品。": "© 2026–2027 Danono Studio · All trademarks belong to their respective owners. These are independent apps.",
   "隱私說明": "Privacy",
   "免責聲明": "Disclaimer",
   "下載引導": "Download guide",
@@ -146,7 +146,7 @@
   "怎麼解除安裝？": "How do I uninstall an app?",
   "使用安裝版時，請開啟 Windows「設定」中的「應用程式」，在清單中找到軟體，選擇「解除安裝」並依照提示操作。PC Mate 免安裝版請先結束程式，保留需要的檔案後再移除解壓縮的程式資料夾。": "Go to Apps in Windows Settings, find the app and select Uninstall. For portable PC Mate, exit the app, save any files you need, then remove the extracted folder.",
   "本站": "This site",
-  "沒有加入訪客追蹤。下載檔案和回報問題時會連到 GitHub。": "No visitor tracking is installed. Downloads and issue reports link to GitHub.",
+  "沒有加入訪客追蹤。下載檔案和回報問題時會連到 GitHub。": " No visitor tracking is installed. Downloads and issue reports link to GitHub.",
   "會連網檢查更新、讀取 Steam 遊戲頁面、查價或測速。沒有遙測，截圖和報告保存在你的電腦。": "Goes online for updates, Steam pages, prices and speed tests. No telemetry. Screenshots and reports stay on your PC.",
   "檢查更新時會連到 GitHub 查詢最新版本。": "Connect to GitHub to check for updates."
 }
